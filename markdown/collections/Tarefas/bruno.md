@@ -1,6 +1,6 @@
 # Metadados da coleção
 
-Ficheiro: [collections/Tarefas/bruno.json](../../../collections/Tarefas/bruno.json).
+Ficheiro: [Tarefas/bruno.json](../../../Tarefas/bruno.json).
 
 Mantém o formato do Bruno fornecido no original; o nome apresentado é Tarefas. Os endpoints ficam nos pedidos individuais.
 

@@ -1,6 +1,6 @@
 # Pedido Bruno: insert-user-b
 
-Ficheiro: [collections/Tarefas/insert-user-b.bru](../../../collections/Tarefas/insert-user-b.bru).
+Ficheiro: [Tarefas/insert-user-b.bru](../../../Tarefas/insert-user-b.bru).
 
 Este pedido de registo/login não precisa de JWT. Mantém o método e os campos do JSON de acordo com o recurso. Para um ID individual, substitui 1 pelo ID devolvido na criação. Os pedidos de login de A, B e admin servem para alternar a conta que estás a testar.
 

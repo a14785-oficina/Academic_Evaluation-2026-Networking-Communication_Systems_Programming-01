@@ -26,7 +26,7 @@ Administrador inicial de demonstração: **admin@exemplo.pt / Admin123!**. O arr
 
 ## Como testar no Bruno
 
-Abrir collections/Tarefas. Os pedidos usam URLs diretos, meta, body:json e headers como no formato do original. Se estiveres no Codespaces, substitui http://127.0.0.1:5000 pelo endereço encaminhado nos pedidos.
+Abrir Tarefas/. Os pedidos usam URLs diretos, meta, body:json e headers como no formato do original. Se estiveres no Codespaces, substitui http://127.0.0.1:5000 pelo endereço encaminhado nos pedidos.
 
 1. Enviar insert-user-a e insert-user-b para criar duas contas comuns.
 2. Enviar login-user-a e copiar apenas o valor de access_token.

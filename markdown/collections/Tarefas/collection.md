@@ -1,6 +1,6 @@
 # Metadados da coleção
 
-Ficheiro: [collections/Tarefas/collection.bru](../../../collections/Tarefas/collection.bru).
+Ficheiro: [Tarefas/collection.bru](../../../Tarefas/collection.bru).
 
 Mantém o formato do Bruno fornecido no original; o nome apresentado é Tarefas. Os endpoints ficam nos pedidos individuais.
 

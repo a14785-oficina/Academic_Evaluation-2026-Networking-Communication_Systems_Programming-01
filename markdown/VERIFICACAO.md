@@ -1,6 +1,6 @@
 # Verificação da adaptação conservadora
 
-58 verificações de integração passaram com Python 3.12.14.
+O relatório de desenvolvimento regista 58 verificações de integração como concluídas com Python 3.12.14. Os scripts ou registos necessários para reproduzir essas verificações não estão incluídos no repositório atual, pelo que os resultados não foram reproduzidos nesta revisão. A coleção Bruno de desktop não foi executada.
 
 O código do bloco __main__ de app.py foi executado sem alterações, numa pasta de instância e base SQLite temporárias. Flask.run foi substituído apenas no processo de verificação para evitar abrir uma porta. Um segundo processo confirmou persistência e ausência de duplicação do admin.
 
